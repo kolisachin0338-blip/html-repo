@@ -1,0 +1,71 @@
+.contenar1{
+    display: block;
+    background-color: blue;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid red;
+    width: 100px;
+    height: 200px;
+
+}
+
+.contenar01{
+     display: block;
+background-color: red;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid red;
+    height: 200px;
+    width: 100px;
+
+
+}
+
+.contenar02{
+     display: block;
+background-color: red;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid red;
+    height: 200px;
+    width: 100px;
+
+
+}
+
+.contenar2{
+    display: inline;
+background-color: red;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid red;
+    height: 100px;
+    width: 200px;
+
+
+
+}
+
+.contener3{
+    display: inline;
+    background-color: green;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid red;
+    height: 100px;
+    width: 200px;
+
+
+}
+
+.contenar4{
+    display: inline-block;
+    background-color:yellow;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid red;
+    height: 100px;
+    width: 200px;
+
+
+}

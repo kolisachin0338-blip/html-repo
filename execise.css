@@ -1,0 +1,75 @@
+
+
+div{
+    display: inline-block;
+    padding: 20px;
+    width: 320px;
+    height: 320px;
+    border: 2px solid green;
+    
+}
+
+
+#sac{
+    background-color: pink;
+}
+
+#sac1{
+    padding: 20px;
+    background-color:blueviolet;
+}
+
+#sac2{
+    background-color:green;
+}
+
+li:nth-child(even){
+    background-color: blueviolet;
+
+}
+
+li:nth-child(odd){
+    background-color: beige;
+}
+
+input{
+    border: 2px solid dotted;
+    font-style: italic;
+}
+
+input:focus{
+    width: 80px;
+    height: 100px;
+    border: 2px solid dotted;
+    background-color: yellowgreenS;
+}
+
+p::first-line{
+    font-style: italic;
+    font-size: 30px;
+}
+
+p::after{
+    content: "💕⚠️";
+}
+
+a{
+    background-color: aqua;
+    font-style: bold;
+}
+
+a:hover{
+    background-color: blue;
+    color: brown;
+}
+
+#p1{
+    font-style: italic;
+
+}
+
+#abc
+{padding: 10px; 
+
+    color:white;
+}

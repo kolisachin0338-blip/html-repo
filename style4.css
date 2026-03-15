@@ -1,0 +1,17 @@
+div p {
+    color: green;
+}
+
+div h1 {
+    color: blue;
+}
+
+body{
+    background-color: pink;
+}
+
+ul > li {
+    font-weight: bold;
+
+    color:yellow;
+}

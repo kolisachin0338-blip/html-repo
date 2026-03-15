@@ -1,0 +1,23 @@
+body {
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color:pink;
+  font-family: Arial, sans-serif;
+}
+
+.profile {
+
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  
+  width: 300px;
+  text-align: center;
+}
+
+h2 {
+  color:red;
+}

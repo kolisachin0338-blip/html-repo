@@ -1,0 +1,38 @@
+.visible{
+    background-color: red;
+    border: 2px solid yellow;
+}
+
+.invisible{
+    visibility: hidden;
+    background-color: green;
+    border: 2px solid yellow;
+
+}
+
+.para{
+    background-color: blue;
+    border: 2px solid yellow;
+
+}
+
+.div1{
+    visibility: hidden;
+    background-color: black;
+    border: 2px solid yellow;
+
+
+}
+.div1:hover{
+    visibility: visible;
+    background-color: blue;
+
+}
+
+.div2{
+    visibility: visible;
+    background-color: green;
+    border: 2px solid yellow;
+
+
+}

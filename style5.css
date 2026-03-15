@@ -1,0 +1,14 @@
+body{
+    background-color: brown;
+    background-image: url("https://t3.ftcdn.net/jpg/01/64/11/80/240_F_164118089_2gXk0GiInKPKmAvKf2XKGFPeBdrd8so1.jpg");
+    background-repeat: no-repeat; background-position: bottom; background-size: auto;
+}
+
+h1 + p + p + h1{
+    color: blue;
+}
+
+.sac ~ p {
+    color: yellow;
+
+}

@@ -1,0 +1,21 @@
+div{
+ background-color: brown;   
+Width: 300px;
+Height: 150px;
+Padding: 20px;
+Border: 2px solid ;
+Margin: 30px;
+}
+
+li{
+    padding: 8px;
+
+}
+
+li:nth-child(odd){
+    background-color: yellow;
+}
+
+li:nth-child(even){
+    background-color: pink;
+}
